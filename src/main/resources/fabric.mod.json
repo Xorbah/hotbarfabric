@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "vertical_bottom_left_hud",
+  "version": "${version}",
+  "name": "Vertical Bottom Left HUD",
+  "description": "Client-side HUD replacement: vertical bottom-left hotbar, vertical XP bar, no HP/hunger/armor/air HUD bars.",
+  "authors": ["TavernCraft / ChatGPT"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.taverncraft.vblh.VerticalBottomLeftHudClient"
+    ]
+  },
+  "mixins": [
+    "vertical_bottom_left_hud.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "26.1.2",
+    "java": ">=25"
+  }
+}
